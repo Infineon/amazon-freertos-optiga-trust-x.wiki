@@ -118,10 +118,10 @@ In the original AWS FreeRTOS documentation a user needs to generate it's own pri
 <a name="import_the_demo"></a>
 ### Import the Amazon FreeRTOS Sample Code into DAVE
 1. Start DAVE.
-2. In DAVE, choose **File**, **Import**. In the **Import** window, expand the **Infineon** folder, choose **DAVE Project**, and then choose **Next**.
+2. In DAVE, choose **File**, **Import**. In the **Import** window, expand the **Infineon** folder, choose **DAVE Project**, and then choose **Next**.<br/>
 ![Dave project import](https://docs.aws.amazon.com/de_de/freertos/latest/userguide/images/startdave1.png)
 3. In the **Import DAVE Projects** window, choose **Select Root Directory**, choose **Browse**, and then choose the XMC4800 demo project.<br/>
-In the directory where you cloned your Amazon FreeRTOS, the demo project is located in demos/infineon/xmc4800_iotkit_trustx/dave.
+In the directory where you cloned your Amazon FreeRTOS, the demo project is located in demos/infineon/xmc4800_iotkit_trustx/dave.<br/>
 ![Dave project import 2](https://docs.aws.amazon.com/de_de/freertos/latest/userguide/images/startdave2.png)
 4. Choose **Finish**. <br/>
 The _aws\_demos_ project should be imported into your workspace and activated.
