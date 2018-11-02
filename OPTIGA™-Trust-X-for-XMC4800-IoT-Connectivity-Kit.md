@@ -3,6 +3,24 @@ The following example demonstrates a security extension for the standard Infineo
 
 <a name="top"></a>
 
+[tocstart]: # (toc start)
+
+  * [Hardware](#hardware)
+  * [Setup overview](#setup_overview)
+  * [Getting Started with the Infineon XMC4800 IoT Connectivity Kit and OPTIGA™ Trust X](#get_started)
+      * [Setting Up Your Environment](#setup_env)
+          * [Install DAVE](#install_dave) 
+          * [Install Segger J-Link Drivers](#install_jlink) 
+          * [Set Up a Serial Connection](#setup_serial_conn)
+      * [Download and Configure Amazon FreeRTOS](#download_project)
+      * [Configure Your Project](#config_project)
+          * [Configure Your AWS IoT endpoint](#config_aws)
+          * [Configure Your Wi-Fi](#config_wifi)
+      * [Build and Run Amazon FreeRTOS Samples](#buildrun_the_demo)
+          * [Import the Amazon FreeRTOS Sample Code into DAVE](#import_the_demo)
+          * [Run the FreeRTOS Demo](#run_the_demo)
+
+[tocend]: # (toc end)
 
 <a name="get_started"></a>
 # Getting Started with the Infineon XMC4800 IoT Connectivity Kit and OPTIGA™ Trust X
