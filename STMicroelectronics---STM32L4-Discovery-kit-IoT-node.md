@@ -1,6 +1,5 @@
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+)![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 ### The following example demonstrates a security extension for the generic STM32L4 Discovery kit IoT node. You might want to try at first the original [Getting Started guide](https://docs.aws.amazon.com/freertos/latest/userguide/getting_started_st.html)
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+)![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+
 
 [tocstart]: # (toc start)
 
