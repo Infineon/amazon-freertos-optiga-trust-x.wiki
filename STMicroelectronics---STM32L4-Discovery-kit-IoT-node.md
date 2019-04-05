@@ -86,8 +86,8 @@ In the original AWS FreeRTOS documentation a user needs to generate it's own pri
 <a name="import_the_demo"></a>
 ### Import the Amazon FreeRTOS Sample Code into DAVE
 1. Open the STM32 System Workbench and enter a name for a new workspace.
-2. From the **File **menu, choose **Import**. Expand **General**, choose **Existing Projects into Workspace**, and then choose **Next**.
-3. In **Select Root Directory**, enter <BASE_FOLDER>\\demos\\st\\stm32l475_discovery\\ac6.
+2. From the **File** menu, choose **Import**. Expand **General**, choose **Existing Projects into Workspace**, and then choose **Next**.
+3. In **Select Root Directory**, enter <BASE_FOLDER>\\demos\\st\\stm32l475_discovery_trustx\\ac6.
 4. The project `aws_demos` should be selected by default.
 5. Choose **Finish **to import the project into STM32 System Workbench.
 6. From the **Project** menu, choose **Build All**. Confirm the project compiles without any errors or warnings.
