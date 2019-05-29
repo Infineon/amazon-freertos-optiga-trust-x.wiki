@@ -8,7 +8,7 @@ This Github repository can be copied into the MingW32 "home"\esp folder.
 
 Trust X is connected to ESP32-DevKitC power supply,  I2C interface, GPIO for software reset and an optional JTAG debugging interface.
 
-You can find some design files [here](https://github.com/Infineon/Assets/blob/master/Espressif%20ESP32%20DevKitC%20and%20ESP%20WROVER%20KIT%20design%20files.pdf).
+You can find the design files [here](https://github.com/Infineon/Assets/blob/master/Espressif%20ESP32%20DevKitC%20and%20ESP%20WROVER%20KIT%20design%20files.pdf).
 
 |ESP32 | Trust X Signal Name|
 |---|:---:|
